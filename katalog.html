@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Bunga — Galerikko</title>
+<meta name="description" content="Kurasi karya seni botani segar terbaik dirangkai tangan oleh Master Florist, siap dikirim hari ini ke seluruh Jabodetabek dengan garansi kesegaran premium.">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-cream font-sans text-ink antialiased">
+
+<header data-site-header></header>
+
+<main>
+
+<!-- ══════════ HERO KATALOG ══════════ -->
+<section class="relative bg-cream">
+  <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div class="absolute right-0 top-[-140px] h-[360px] w-[620px] rounded-xl bg-blush/25 blur-[100px]"></div>
+  </div>
+
+  <div class="relative mx-auto max-w-content px-6 pb-10 pt-11 lg:px-16">
+    <p class="eyebrow text-[12px] font-bold uppercase text-maroon">Floristry Haute-Couture Jakarta</p>
+    <h1 class="mt-5 max-w-[780px] font-display text-[46px] font-normal leading-[1.08] tracking-[-0.01em] text-ink lg:text-[58px]">
+      Koleksi Rangkaian Bunga Haute-Couture
+    </h1>
+    <div class="mt-5 flex flex-wrap items-end justify-between gap-5">
+      <p class="max-w-[680px] text-[17px] leading-[1.7] text-ink-muted">
+        Kurasi karya seni botani segar terbaik dirangkai tangan oleh Master Florist kami, siap dikirim hari ini ke seluruh Jabodetabek dengan garansi kesegaran premium.
+      </p>
+      <span class="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2 text-[14px] text-ink shadow-card">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-mint-mid opacity-70"></span>
+          <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-mint-mid"></span>
+        </span>
+        Pengiriman Instan Aktif Hari Ini
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TOOLBAR ══════════ -->
+<section class="bg-cream pb-8">
+  <div class="mx-auto max-w-content px-6 lg:px-16">
+    <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-4 rounded-xl bg-white px-7 py-5 shadow-card">
+      <div class="flex min-w-0 flex-wrap items-center gap-x-5 gap-y-2">
+        <p class="shrink-0 text-[18px] font-semibold text-ink">Menampilkan <span data-total>24</span> Karya Rangkaian Bunga</p>
+        <p class="hidden items-center gap-2 text-[13px] text-ink-muted xl:flex">
+          <span class="h-1.5 w-1.5 rounded-full bg-blush"></span>
+          Bunga potong segar harian langsung dari kebun mitra
+        </p>
+      </div>
+
+      <div class="flex shrink-0 items-center gap-3">
+        <label for="sort" class="eyebrow text-[11px] font-semibold uppercase text-ink-muted">Urutan:</label>
+        <select id="sort" class="rounded border border-line bg-white px-3 py-2.5 text-[14px] text-ink transition focus:border-maroon focus:outline-none focus:ring-1 focus:ring-maroon">
+          <option value="populer">Terpopuler &amp; Pilihan Florist</option>
+          <option value="murah">Harga Terendah</option>
+          <option value="mahal">Harga Tertinggi</option>
+          <option value="rating">Rating Tertinggi</option>
+        </select>
+
+        <div class="flex gap-1 rounded border border-line p-1">
+          <button data-view="3" aria-label="Tampilan 3 kolom" class="view-btn is-active">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>
+          </button>
+          <button data-view="4" aria-label="Tampilan 4 kolom" class="view-btn">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="10" y="3" width="5" height="5" rx="1"/><rect x="17" y="3" width="4" height="5" rx="1"/><rect x="3" y="10" width="5" height="5" rx="1"/><rect x="10" y="10" width="5" height="5" rx="1"/><rect x="17" y="10" width="4" height="5" rx="1"/><rect x="3" y="17" width="5" height="4" rx="1"/><rect x="10" y="17" width="5" height="4" rx="1"/><rect x="17" y="17" width="4" height="4" rx="1"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FILTER + GRID ══════════ -->
+<section class="bg-cream pb-20">
+  <div class="mx-auto max-w-content px-6 lg:px-16">
+    <div class="grid gap-6 lg:grid-cols-[266px_1fr] lg:items-start">
+
+      <!-- ── Sidebar filter ── -->
+      <aside class="rounded-xl bg-white p-6 shadow-card lg:sticky lg:top-[100px]">
+        <div class="flex items-center justify-between border-b border-maroon/20 pb-4">
+          <h2 class="flex items-center gap-2 font-display text-[21px] font-medium text-ink">
+            <svg class="h-[18px] w-[18px] text-maroon" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" stroke-linecap="round"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
+            Filter Pesanan
+          </h2>
+          <button id="reset" class="eyebrow text-[11px] font-bold uppercase text-maroon transition hover:text-maroon-dark">Reset</button>
+        </div>
+
+        <form id="filters" class="divide-y divide-line">
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Momen / Acara</legend>
+            <div class="mt-4 space-y-3">
+              <label class="flt"><input type="checkbox" name="momen" value="ulang-tahun"><span>Ulang Tahun (Birthday)</span></label>
+              <label class="flt"><input type="checkbox" name="momen" value="anniversary"><span>Anniversary &amp; Kasih Sayang</span></label>
+              <label class="flt"><input type="checkbox" name="momen" value="grand-opening"><span>Selamat &amp; Grand Opening</span></label>
+              <label class="flt"><input type="checkbox" name="momen" value="wisuda"><span>Kelulusan / Wisuda</span></label>
+              <label class="flt"><input type="checkbox" name="momen" value="simpati"><span>Simpati &amp; Belasungkawa</span></label>
+              <label class="flt"><input type="checkbox" name="momen" value="interior"><span>Dekorasi Interior Rumah</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Kategori Rangkaian</legend>
+            <div class="mt-4 space-y-3">
+              <label class="flt"><input type="checkbox" name="kategori" value="hand-bouquet"><span>Hand Bouquet Mewah</span></label>
+              <label class="flt"><input type="checkbox" name="kategori" value="ceramic-vase"><span>Ceramic Table Vase</span></label>
+              <label class="flt"><input type="checkbox" name="kategori" value="glass-cylinder"><span>Glass Cylinder Floral</span></label>
+              <label class="flt"><input type="checkbox" name="kategori" value="bloom-box"><span>Flower Bloom Box Eksklusif</span></label>
+              <label class="flt"><input type="checkbox" name="kategori" value="standing"><span>Standing Acrylic Florals</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Palet Nuansa Warna</legend>
+            <div class="mt-4 flex flex-wrap gap-2.5" role="group" aria-label="Palet warna">
+              <button type="button" class="swatch is-active" data-color="Blush Pink &amp; Rose" style="background:#F2A0B5"></button>
+              <button type="button" class="swatch" data-color="Ivory &amp; Putih" style="background:#F6F1E7"></button>
+              <button type="button" class="swatch" data-color="Peach &amp; Apricot" style="background:#F6C9A6"></button>
+              <button type="button" class="swatch" data-color="Crimson &amp; Maroon" style="background:#780026"></button>
+              <button type="button" class="swatch" data-color="Lavender &amp; Lilac" style="background:#C9B6EE"></button>
+              <button type="button" class="swatch" data-color="Golden &amp; Kuning" style="background:#F2CE63"></button>
+            </div>
+            <p class="mt-3 text-[13px] text-maroon">Terpilih: <span id="warna-terpilih">Blush Pink &amp; Rose</span></p>
+          </fieldset>
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Bunga Utama</legend>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <button type="button" class="chip is-active">Mawar Ekuador</button>
+              <button type="button" class="chip">Peony Belanda</button>
+              <button type="button" class="chip">Tulip Belanda</button>
+              <button type="button" class="chip">Lily Casablanca</button>
+              <button type="button" class="chip">Hydrangea</button>
+              <button type="button" class="chip">Sunflower</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Rentang Harga</legend>
+            <div class="mt-4 space-y-3">
+              <label class="flt"><input type="radio" name="harga" value="0-400000"><span>&lt; Rp 400.000</span></label>
+              <label class="flt"><input type="radio" name="harga" value="400000-700000"><span>Rp 400.000 – Rp 700.000</span></label>
+              <label class="flt"><input type="radio" name="harga" value="700000-1200000"><span>Rp 700.000 – Rp 1.200.000</span></label>
+              <label class="flt"><input type="radio" name="harga" value="1200000-99999999"><span>&gt; Rp 1.200.000</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="py-6">
+            <legend class="text-[17px] font-semibold text-ink">Waktu Pengiriman</legend>
+            <div class="mt-4 space-y-3">
+              <label class="flt"><input type="checkbox" name="kirim" value="same-day"><span>Same-Day Ready (&lt; 3 Jam)</span></label>
+              <label class="flt"><input type="checkbox" name="kirim" value="pre-order"><span>Pre-Order Spesial Impor</span></label>
+            </div>
+          </fieldset>
+
+          <div class="pt-6">
+            <button type="submit" class="flex w-full items-center justify-center gap-2 rounded bg-maroon px-5 py-3 text-[15px] font-medium text-white transition hover:bg-maroon-dark">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>
+              Terapkan Filter
+            </button>
+          </div>
+        </form>
+      </aside>
+
+      <!-- ── Grid produk ── -->
+      <div>
+        <div id="grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+
+        <p id="kosong" class="hidden rounded-xl bg-white px-6 py-16 text-center text-[16px] text-ink-muted shadow-card">
+          Tidak ada rangkaian yang cocok dengan filter ini. Coba longgarkan pilihan Anda atau
+          <button type="button" id="reset2" class="font-medium text-maroon underline">reset filter</button>.
+        </p>
+
+        <!-- Paginasi -->
+        <div class="mt-10 flex flex-wrap items-center justify-between gap-5 border-t border-line pt-7">
+          <p class="text-[14px] text-ink-muted">Menampilkan <span data-shown>1 – 9</span> dari <span data-total>24</span> Koleksi</p>
+          <nav class="flex items-center gap-1.5" aria-label="Paginasi">
+            <button class="page-btn" aria-label="Sebelumnya" disabled>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg>
+            </button>
+            <button class="page-btn is-active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <span class="px-1.5 text-ink-muted">…</span>
+            <button class="page-btn flex items-center gap-1 px-4 font-medium text-maroon">
+              Berikutnya
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg>
+            </button>
+          </nav>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA BESPOKE ══════════ -->
+<section class="bg-cream pb-20">
+  <div class="mx-auto max-w-content px-6 lg:px-16">
+    <div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-maroon-dark via-maroon to-maroon-deep px-10 py-14 shadow-hero lg:px-14">
+      <div aria-hidden="true" class="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-white/10 blur-3xl"></div>
+      <div class="relative grid gap-10 lg:grid-cols-[1fr_360px] lg:items-center">
+        <div>
+          <p class="eyebrow text-[12px] font-bold uppercase text-white/70">Bespoke Floral Atelier</p>
+          <h2 class="mt-5 font-display text-[36px] font-normal leading-[1.15] text-white lg:text-[42px]">
+            Belum Menemukan Rangkaian yang Pas?<br>
+            <em class="italic">Buat Buket Custom Bersama Master Florist Kami.</em>
+          </h2>
+          <p class="mt-6 max-w-[600px] text-[15px] leading-[1.75] text-white/80">
+            Diskusikan palet warna favorit, jenis bunga impor impian, dan budget personal Anda. Tim florist profesional kami siap merangkai khusus dengan konsultasi 1-on-1 tanpa biaya tambahan.
+          </p>
+        </div>
+        <div class="lg:text-right">
+          <a href="https://wa.me/622158924411" target="_blank" rel="noopener"
+             class="inline-flex items-center gap-2.5 rounded-lg bg-white px-7 py-4 text-[15px] font-medium text-maroon shadow-float transition hover:bg-blush">
+            <svg class="h-[18px] w-[18px] text-mint-mid" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6a8.4 8.4 0 1 1 15.6-4.2Z" stroke-linejoin="round"/></svg>
+            Konsultasi WhatsApp Florist
+          </a>
+          <p class="mt-4 flex items-center gap-2 text-[13px] text-white/70 lg:justify-end">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2" stroke-linecap="round"/></svg>
+            Respon kilat: &lt; 5 Menit (08:00 – 20:00 WIB)
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section id="faq" class="bg-cream pb-24">
+  <div class="mx-auto max-w-content px-6 lg:px-16">
+    <div class="mx-auto max-w-[700px] text-center">
+      <p class="eyebrow text-[12px] font-bold uppercase text-maroon">Informasi Layanan</p>
+      <h2 class="mt-4 font-display text-[36px] font-normal leading-tight text-ink lg:text-[42px]">Seputar Pemesanan &amp; Pengiriman Bunga</h2>
+      <p class="mt-4 text-[16px] leading-relaxed text-ink-muted">Panduan singkat pengiriman bunga segar, penulisan kartu ucapan, dan garansi sampai di tujuan.</p>
+    </div>
+
+    <div class="mx-auto mt-12 grid max-w-[1030px] gap-6 md:grid-cols-2">
+
+      <article class="rounded-xl bg-white p-7 shadow-card">
+        <h3 class="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-maroon" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 7h10v8H3zM13 10h4l3 3v2h-7z" stroke-linejoin="round"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg>
+          Berapa lama estimasi pengiriman Same-Day di Jabodetabek?
+        </h3>
+        <p class="mt-3 pl-8 text-[14px] leading-[1.8] text-ink-muted">Untuk pesanan rangkaian berlabel "Same-Day Ready", kami dapat memproses dan mengantarkan buket bunga Anda dalam kurun waktu 2 hingga 3 jam setelah konfirmasi pembayaran ke seluruh area Jakarta, Tangerang, Depok, dan Bekasi.</p>
+      </article>
+
+      <article class="rounded-xl bg-white p-7 shadow-card">
+        <h3 class="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-maroon" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" stroke-linejoin="round"><path d="M4 19.5V6a2 2 0 0 1 2-2h11l3 3v12.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5Z"/><path d="M8 11c2.5-1.5 4 1.5 6.5 0" stroke-linecap="round"/></svg>
+          Apakah sudah termasuk kartu ucapan dan tas eksklusif?
+        </h3>
+        <p class="mt-3 pl-8 text-[14px] leading-[1.8] text-ink-muted">Setiap pemesanan karya flora kami sudah disertai Complimentary Gold-Foil Wish Card bertekstur mewah yang dapat Anda cantumkan pesannya, flower care guide, serta Galerikko waterproof carry bag pelindung buket.</p>
+      </article>
+
+      <article class="rounded-xl bg-white p-7 shadow-card">
+        <h3 class="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-maroon" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" stroke-linejoin="round"><path d="M12 3.2c3.1 3.8 5.6 6.3 5.6 9.3a5.6 5.6 0 0 1-11.2 0c0-3 2.5-5.5 5.6-9.3Z"/></svg>
+          Bagaimana Galerikko menjaga bunga tetap segar saat perjalanan?
+        </h3>
+        <p class="mt-3 pl-8 text-[14px] leading-[1.8] text-ink-muted">Semua buket kami dirangkai menggunakan gel hidrasi bio-organik khusus di bagian pangkal batang yang mampu mempertahankan kelembapan bunga hingga 36 jam selama proses ekspedisi kurir khusus berpendingin udara.</p>
+      </article>
+
+      <article class="rounded-xl bg-white p-7 shadow-card">
+        <h3 class="flex items-start gap-3 text-[17px] font-semibold leading-snug text-ink">
+          <svg class="mt-0.5 h-5 w-5 shrink-0 text-maroon" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.6 12.2 2.3 2.3 4.5-4.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Bagaimana jika rangkaian bunga tiba dalam kondisi layu atau rusak?
+        </h3>
+        <p class="mt-3 pl-8 text-[14px] leading-[1.8] text-ink-muted">Kami memberikan Garansi Kesegaran 100%. Jika buket tiba dalam keadaan kurang sempurna, cukup kirimkan foto unboxing via WhatsApp Concierge kami dalam kurun 3 jam, dan kami akan segera mengirimkan rangkaian pengganti baru tanpa biaya.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/katalog.js"></script>
+
+</body>
+</html>
